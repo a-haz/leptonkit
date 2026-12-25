@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Capture and process radiometric Y16 frames from a FLIR Lepton on a PureThermal board"
 readme = "README.md"
 license = {text = "MIT"}
-authors = [{name = "Aiman Hazim", email = "dev@aimanhazim.com"}]
+authors = [{name = "Aiman Hazim", email = "277709120+a-haz@users.noreply.github.com"}]
 requires-python = ">=3.9"
 dependencies = [
     "numpy>=1.22",
